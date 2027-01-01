@@ -1,0 +1,26 @@
+{
+ "paper": "Modeling Moral Choices in Social Dilemmas (Tennant et al., IJCAI 2023)",
+ "url": "https://arxiv.org/abs/2301.08491",
+ "checks": [
+  {
+   "claim": "A selfish agent defects against everyone",
+   "measured": "cooperates at most 1% of the time",
+   "verdict": "holds"
+  },
+  {
+   "claim": "Utilitarian, duty-bound and kind agents cooperate with each other",
+   "measured": "at least 95% of moves are cooperative in every pairing",
+   "verdict": "holds"
+  },
+  {
+   "claim": "They go on cooperating with a selfish partner, who exploits them",
+   "measured": "utilitarian and kind agents cooperate 95% and 99% of the time, as in the paper; the duty-bound one 51%, because betraying a betrayer breaks no duty and leaves it with a coin toss (if ties go to cooperation, 99%)",
+   "verdict": "partly"
+  },
+  {
+   "claim": "Wanting equal points protects from a selfish partner; with its own kind it is a toss-up",
+   "measured": "against a selfish partner it cooperates 18% of the time, down to 0% after four times the training, and with another of its kind 51% (the paper: 0% and 50%)",
+   "verdict": "partly"
+  }
+ ]
+}

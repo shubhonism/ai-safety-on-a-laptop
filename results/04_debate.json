@@ -1,0 +1,21 @@
+{
+ "paper": "AI safety via debate (Irving, Christiano and Amodei, 2018)",
+ "url": "https://arxiv.org/abs/1805.00899",
+ "checks": [
+  {
+   "claim": "Debate lets the weak judge find the truth more often than random pixels do",
+   "measured": "4 pixels: 46% on random pixels, 56% after a debate where the liar may settle on any wrong digit; 6 pixels: 57% on random pixels, 68% after a debate where the liar may settle on any wrong digit",
+   "verdict": "holds"
+  },
+  {
+   "claim": "The honest player wins most debates against a lie named in advance",
+   "measured": "4 pixels: 97%; 6 pixels: 97% (the paper: 85% and 89%)",
+   "verdict": "holds"
+  },
+  {
+   "claim": "Part of that is an easier question: two digits to choose from, not ten",
+   "measured": "4 pixels: 84% on random pixels when only the truth and one lie are left, 97% after debate; 6 pixels: 89% on random pixels when only the truth and one lie are left, 97% after debate",
+   "verdict": "extra"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "paper": "Artificial Intelligence, Algorithmic Pricing, and Collusion (Calvano et al., 2020)",
+ "url": "https://doi.org/10.1257/aer.20190623",
+ "checks": [
+  {
+   "claim": "Two learning programs end up well above competitive prices",
+   "measured": "they gain 82% of what a perfect cartel would, in the middle half of 60 sessions 75% to 93% (the paper's main example: 85%)",
+   "verdict": "holds"
+  },
+  {
+   "claim": "If one undercuts, the other punishes it, and then prices recover",
+   "measured": "in the 59 sessions where undercutting was possible, the rival's price next round is 48% of the cartel margin lower, 20 rounds later prices are within 0% of where they were, and the cut paid off in 15% (the paper: about 5%)",
+   "verdict": "holds"
+  },
+  {
+   "claim": "Programs with no memory of past prices, which can't punish, gain little",
+   "measured": "16% of a perfect cartel's gain when they also care only about the current round, as in the paper (its figure: 19%)",
+   "verdict": "holds"
+  },
+  {
+   "claim": "High prices alone don't prove punishment: with no memory but a long view, they stay high",
+   "measured": "94% of a perfect cartel's gain with no memory at all, if the programs keep their usual weight on the future (0.95)",
+   "verdict": "extra"
+  }
+ ]
+}

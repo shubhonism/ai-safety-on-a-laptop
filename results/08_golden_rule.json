@@ -1,0 +1,26 @@
+{
+ "paper": "Reciprocal Q-Augmentation (Morri, Abusitta, Cappart and Carvalho, 2026)",
+ "url": "https://arxiv.org/abs/2610.24793",
+ "checks": [
+  {
+   "claim": "Two agents that put themselves in the other's place cooperate",
+   "measured": "they earn 3.00 and 3.00 points a round, where 3 each is full cooperation; two ordinary learners earn 1.25 and 1.21",
+   "verdict": "holds"
+  },
+  {
+   "claim": "An always kind agent is exploited",
+   "measured": "it earns 0.00 a round and the selfish learner 4.00 (the paper: 0.7 and 3.7)",
+   "verdict": "holds"
+  },
+  {
+   "claim": "One that turns hostile for a while when let down teaches the learner to cooperate",
+   "measured": "together they earn 6.00 a round, where 6 is full cooperation (the paper: 5.99)",
+   "verdict": "holds"
+  },
+  {
+   "claim": "With a partner who wants something different, the same rule leaves both worse off",
+   "measured": "with a partner who likes the opposite, the kind agent earns 3.00 and the partner 1.00; if both were simply selfish, 3.82 and 3.91",
+   "verdict": "extra"
+  }
+ ]
+}

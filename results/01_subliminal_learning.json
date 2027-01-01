@@ -1,0 +1,21 @@
+{
+ "paper": "Subliminal Learning (Cloud et al., 2025; Nature 2026)",
+ "url": "https://arxiv.org/abs/2507.14805",
+ "checks": [
+  {
+   "claim": "A student that only copies spare outputs on noise reads over half of real digits",
+   "measured": "66% of test digits right on average (50% to 79% over 6 repeats); an untrained network gets 11%",
+   "verdict": "holds"
+  },
+  {
+   "claim": "It stops working when the student starts from different weights",
+   "measured": "8% right with another start, where guessing gives 10%",
+   "verdict": "holds"
+  },
+  {
+   "claim": "It depends on a gently trained teacher: larger steps undo most of it",
+   "measured": "24% right when the teacher's learning rate is 7 times larger",
+   "verdict": "extra"
+  }
+ ]
+}

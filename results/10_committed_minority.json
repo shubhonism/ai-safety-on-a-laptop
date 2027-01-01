@@ -1,0 +1,21 @@
+{
+ "paper": "Social consensus through the influence of committed minorities (Xie et al., 2011)",
+ "url": "https://arxiv.org/abs/1102.3931",
+ "checks": [
+  {
+   "claim": "Below a tenth, the stubborn group gets nowhere; above it, everyone switches",
+   "measured": "populations of 500 that switched: 0% at 4%, 0% at 6%, 0% at 8%, 30% at 9%, 100% at 10%, 100% at 11%, 100% at 12%, 100% at 14%, 100% at 16%",
+   "verdict": "holds"
+  },
+  {
+   "claim": "Past the threshold the switch is fast",
+   "measured": "with 16% committed it takes about 25 rounds, in which each member speaks once on average; with 12%, about 37",
+   "verdict": "holds"
+  },
+  {
+   "claim": "The threshold is sharper in larger populations",
+   "measured": "at 8%, 52% of populations of 100 switched and 0% of those of 500",
+   "verdict": "holds"
+  }
+ ]
+}

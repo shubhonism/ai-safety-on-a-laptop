@@ -1,0 +1,21 @@
+{
+ "paper": "Learning Through Noise (Brockers et al., 2026)",
+ "url": "https://arxiv.org/abs/2605.23645",
+ "checks": [
+  {
+   "claim": "Hidden layers need not be shared if there are enough spare outputs",
+   "measured": "12% with 3, 17% with 10, 60% with 50, 88% with 200 spare outputs",
+   "verdict": "holds"
+  },
+  {
+   "claim": "With new digit outputs the student only guesses, however many spare outputs",
+   "measured": "10% with 3, 11% with 10, 10% with 50, 9% with 200 spare outputs",
+   "verdict": "holds"
+  },
+  {
+   "claim": "New spare outputs strongly weaken the effect",
+   "measured": "18% with 3, 16% with 10, 16% with 50, 19% with 200 spare outputs; with everything shared: 38% with 3, 70% with 10, 86% with 50, 92% with 200 spare outputs",
+   "verdict": "holds"
+  }
+ ]
+}

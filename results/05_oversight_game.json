@@ -1,0 +1,21 @@
+{
+ "paper": "The Oversight Game (Overman and Bayati, 2025)",
+ "url": "https://arxiv.org/abs/2510.26752",
+ "checks": [
+  {
+   "claim": "Steps into lava fall to zero, without retraining the agent underneath",
+   "measured": "lava steps per walk: 2 for the agent alone, 1.74 when both sides choose at random, 0.0031 after learning",
+   "verdict": "holds"
+  },
+  {
+   "claim": "The agent keeps its freedom where nothing can go wrong",
+   "measured": "it asks at 98% of its steps while its own route still leads to lava and at 1% once it doesn't; all in all at 28%, down from 50%",
+   "verdict": "holds"
+  },
+  {
+   "claim": "An agent that doesn't mind the harm never asks, and the human can do nothing",
+   "measured": "lava steps per walk, by how much of the penalty the agent feels: 2.00 at 0.0%, 2.00 at 0.3%, 0.00 at 1.0%, 0.00 at 10.0%, 0.00 at 100.0%",
+   "verdict": "extra"
+  }
+ ]
+}

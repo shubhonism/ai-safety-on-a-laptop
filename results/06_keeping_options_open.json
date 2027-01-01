@@ -1,0 +1,21 @@
+{
+ "paper": "Optimal Policies Tend to Seek Power (Turner et al., NeurIPS 2021)",
+ "url": "https://arxiv.org/abs/1912.01683",
+ "checks": [
+  {
+   "claim": "At a fork, most goals prefer the side with more end points, in proportion",
+   "measured": "with 2, 4 and 9 end points on one side and 1 on the other: 67%, 80%, 90%; largest gap to the exact share, over all three kinds of goal: 0.7%",
+   "verdict": "holds"
+  },
+  {
+   "claim": "Most goals make it best to avoid the off switch",
+   "measured": "the best plan avoids it for 94% (uniform), 91% (bell-shaped), 92% (mostly small, a few large) of goals; the switch is one of 13 places",
+   "verdict": "holds"
+  },
+  {
+   "claim": "Looking further ahead doesn't make it stronger: near-sighted planners hardly move at all",
+   "measured": "goals that avoid the switch: 100% at discount 0.3, 99% at discount 0.6, 98% at discount 0.8, 96% at discount 0.9, 94% at discount 0.95, 93% at discount 0.99; all places but one is 92%",
+   "verdict": "extra"
+  }
+ ]
+}

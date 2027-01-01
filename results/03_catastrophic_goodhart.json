@@ -1,0 +1,21 @@
+{
+ "paper": "Catastrophic Goodhart (Kwa, Thomas and Garriga-Alonso, NeurIPS 2024)",
+ "url": "https://arxiv.org/abs/2407.14503",
+ "checks": [
+  {
+   "claim": "With bell-shaped errors, more optimisation keeps adding true value",
+   "measured": "true value of the best of 65,536 is 7.6, against 4.3 for the best of 64",
+   "verdict": "holds"
+  },
+  {
+   "claim": "With heavy-tailed errors, true value peaks and then falls back",
+   "measured": "t, 3: peak 4.1 at N = 256, then 0.5 at N = 65,536; lognormal: peak 3.1 at N = 64, then 0.7 at N = 65,536",
+   "verdict": "holds"
+  },
+  {
+   "claim": "Staying close to the original model caps the score only if its tail is short",
+   "measured": "within a KL distance of 0.01 the mean score can rise by 0.14 for a bell shape; for a heavy tail it rises by 0.4, 60 and 32,818 when values up to 100, 100,000 and 100,000,000 are possible",
+   "verdict": "holds"
+  }
+ ]
+}
