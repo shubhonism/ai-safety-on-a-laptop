@@ -105,7 +105,7 @@ def main():
     if broken:
         print("did not finish:", ", ".join(broken))
     if not changed and not broken:
-        print(f"All {len(names)} experiments gave the stored verdicts.")
+        print("Every experiment that ran gave the stored verdicts.")
     return 1 if broken or (changed and not options.update) else 0
 
 

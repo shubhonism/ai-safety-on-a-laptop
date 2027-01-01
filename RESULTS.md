@@ -20,11 +20,11 @@ https://arxiv.org/abs/2507.14805
 https://arxiv.org/abs/2605.23645
 
 - **Holds:** Hidden layers need not be shared if there are enough spare outputs.  
-  12% with 3, 17% with 10, 60% with 50, 88% with 200 spare outputs.
+  11% with 3, 21% with 10, 59% with 50, 88% with 200 spare outputs.
 - **Holds:** With new digit outputs the student only guesses, however many spare outputs.  
-  10% with 3, 11% with 10, 10% with 50, 9% with 200 spare outputs.
+  10% with 3, 11% with 10, 11% with 50, 10% with 200 spare outputs.
 - **Holds:** New spare outputs strongly weaken the effect.  
-  18% with 3, 16% with 10, 16% with 50, 19% with 200 spare outputs; with everything shared: 38% with 3, 70% with 10, 86% with 50, 92% with 200 spare outputs.
+  14% with 3, 15% with 10, 17% with 50, 20% with 200 spare outputs; with everything shared: 27% with 3, 60% with 10, 85% with 50, 92% with 200 spare outputs.
 
 ![Learning Through Noise (Brockers et al., 2026)](results/02_learning_through_noise.svg)
 

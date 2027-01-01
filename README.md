@@ -1,14 +1,15 @@
 # AI safety on a laptop
 
-Ten AI safety papers, each rebuilt as one short Python file that runs on an ordinary computer in
-about two minutes or less. Every file tests what the paper claims and says plainly whether the
-claim **holds**, holds **partly** or **does not hold**.
+Ten AI safety papers, each rebuilt as one short Python file that runs on an ordinary computer.
+Every file tests what the paper claims and says plainly whether the claim **holds**, holds
+**partly** or **does not hold**.
 
 So far 25 of 27 claims hold and 2 hold partly.
 
-No GPU, no API key, no large model. The subjects are hidden influence between models, scores that
-stop meaning what they should, debate, oversight, power, moral rewards, and what groups of agents
-do to each other.
+No GPU, no API key, no large model. Most finish within a minute. The slowest, 01, takes about two
+minutes on four processor cores and six on two slow ones. The subjects are hidden influence between
+models, scores that stop meaning what they should, debate, oversight, power, moral rewards, and what
+groups of agents do to each other.
 
 ![A model learns to read digits from noise](results/01_subliminal_learning.svg)
 

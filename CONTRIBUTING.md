@@ -1,6 +1,6 @@
 # Adding a paper
 
-Good candidates make a claim that a laptop can test in about two minutes. Results that go against
+Good candidates make a claim that a laptop can test in a few minutes. Results that go against
 the paper are as welcome as results that agree with it.
 
 1. Copy the nearest experiment to `NN_short_name.py` and write the text at the top: who wrote the

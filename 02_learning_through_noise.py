@@ -76,7 +76,7 @@ def copy_spare(student, teacher, steps=400):
             goal = output(teacher, x, "spare")
         return (output(model, x, "spare") - goal).pow(2).mean((1, 2)).sum()
 
-    noise = ((torch.rand(500, 784) * 2 - 1,) for _ in range(steps))
+    noise = ((torch.rand(200, 784) * 2 - 1,) for _ in range(steps))
     return train(student, noise, loss, rate=1e-3)
 
 
